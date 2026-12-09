@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Treino de Comunicação</title>
+<style>
+:root{--bg:#0d1410;--surface:#141e18;--line:#202e25;--text:#edf1ec;--muted:#8fa093;--accent:#cbb06a;--green:#7da688}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;min-height:100vh}
+header{padding:48px 20px;text-align:center;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(28px,6vw,44px);letter-spacing:.02em}
+header p{color:var(--muted);margin-top:10px}
+main{max-width:900px;margin:0 auto;padding:24px 20px 60px;display:grid;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h2{color:var(--accent);font-size:18px;margin-bottom:8px}
+.card p,.card li{color:var(--muted);line-height:1.6}
+ul{padding-left:20px}
+button{background:var(--green);color:#0d1410;border:0;border-radius:10px;padding:12px 18px;font-weight:800;cursor:pointer}
+#desafio{margin-top:12px;font-size:18px;color:var(--text)}
+footer{text-align:center;color:var(--muted);padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>Treino de Comunicação</h1>
+<p>Fale com mais clareza, confiança e presença — um treino por dia.</p>
+</header>
+<main>
+<section class="card">
+<h2>1. Fale devagar, respire</h2>
+<p>Antes de falar, respire fundo uma vez. Falar devagar não é falar mal — é dar tempo pra sua ideia chegar inteira.</p>
+</section>
+<section class="card">
+<h2>2. Uma ideia por frase</h2>
+<p>Frases curtas são mais fortes. Diga uma coisa, pare, depois continue. Quem ouve agradece.</p>
+</section>
+<section class="card">
+<h2>3. Escute de verdade</h2>
+<p>Não prepare a resposta enquanto o outro fala. Escute até o fim, repita com suas palavras e só então responda.</p>
+</section>
+<section class="card">
+<h2>Desafio do dia</h2>
+<p>Clique e receba um treino rápido pra fazer agora:</p>
+<button onclick="novoDesafio()">Novo desafio</button>
+<p id="desafio">Clique no botão pra começar.</p>
+</section>
+<section class="card">
+<h2>Checklist rápido</h2>
+<ul>
+<li>Olhe nos olhos (ou pra câmera)</li>
+<li>Postura aberta, sem cruzar os braços</li>
+<li>Voz firme, sem pressa no final da frase</li>
+<li>Pergunte: “fez sentido?”</li>
+</ul>
+</section>
+</main>
+<footer>Treino de Comunicação • feito pra praticar todo dia</footer>
+<script>
+const desafios=[
+"Fale por 1 minuto sobre seu dia, sem usar 'tipo' e 'né'.",
+"Explique um assunto que você gosta pra alguém que não conhece nada dele.",
+"Grave um áudio de 30 segundos se apresentando e ouça depois.",
+"Faça uma pergunta aberta pra alguém hoje, em vez de uma pergunta de sim ou não.",
+"Conte uma história em 3 frases: começo, meio e fim."
+];
+function novoDesafio(){document.getElementById('desafio').textContent=desafios[Math.floor(Math.random()*desafios.length)];}
+</script>
+</body>
+</html>
